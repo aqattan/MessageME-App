@@ -31,6 +31,7 @@ gem 'jquery-rails'
 gem 'turbolinks', '~> 5.2.1'
 gem 'bcrypt'
 gem 'hirb'
+gem 'coffee-rails', '~> 5.0'
 # Use Redis adapter to run Action Cable in production
 # gem "redis", "~> 4.0"
 
