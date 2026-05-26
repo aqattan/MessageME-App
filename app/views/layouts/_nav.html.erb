@@ -1,17 +1,17 @@
-<a class="item" href="/">
-  Chatroom
-</a>
-<a class="item">
-  Messages
-</a>
+<%= link_to 'Chatroom', root_path, class: 'item' %>
 <div class="right menu">
   <div class="ui dropdown item">
+    <% if logged_in? %>
+      <%= "Hello #{current_user.username}" %>
+    <% end %>
+    &nbsp; &nbsp; &nbsp;
     Account <i class="dropdown icon"></i>
     <div class="menu">
       <% if logged_in? %>
         <%= link_to 'Logout', logout_path, method: :delete, class: 'item' %>
       <% else %>
         <%= link_to 'Log in', login_path, class: 'item' %>
+        <%= link_to 'Sign up', signup_path, class: 'item' %>
       <% end %>
     </div>
   </div>
